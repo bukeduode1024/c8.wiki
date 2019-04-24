@@ -1,1 +1,1 @@
-Welcome to the c8 wiki!
+www.cccccccc8.xyz
